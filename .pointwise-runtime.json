@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-B", "-m", "railstore.cli", "setup"]
+  ],
+  "verify": ["python3", "-B", "-m", "railstore.cli", "verify"],
+  "demo": ["python3", "-B", "-m", "railstore.cli", "demo"]
+}

@@ -15,3 +15,7 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# railstore local verification/demo work trees
+.verify-tmp/
+.demo-work/
